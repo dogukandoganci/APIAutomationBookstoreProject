@@ -79,7 +79,11 @@ src/
     │   └── utils/           # Utility classes
     └── resources/
         ├── config.properties
-        └── testdata/        # Test data files
+        └── schemas/         # JSON schema files
+target/
+├── allure-results/         # Allure test results
+└── site/allure-maven-plue-maven-plugin/  # Allure HTML report
+test-output/                # TestNG HTML reports
 ```
 
 ## Running Tests
@@ -119,9 +123,15 @@ mvn test -DsuiteXmlFile=testng.xml
 3. **View Report**
    - Open browser and navigate to `http://localhost:8080`
 
-### ExtentReports
-- Reports are automatically generated in the `reports/` directory
+### TestNG Reports
+- Reports are automatically generated in the `test-output/` directory
 - HTML reports with detailed test execution information
+- Open `test-output/index.html` in your browser to view the report
+
+### Allure Reports
+- Allure results are generated in the `target/allure-results/` directory
+- Generate HTML report: `mvn allure:report`
+- View report: `mvn allure:serve`
 
 ## Configuration
 
@@ -135,8 +145,8 @@ timeout=30
 retry.count=3
 
 # Reporting Configuration
-report.path=reports
-allure.results=allure-results
+testng.report.path=test-output
+allure.results=target/allure-results
 ```
 
 ### TestNG Configuration
@@ -181,6 +191,4 @@ Book book = TestDataGenerator.generateRandomBook();
 Author author = TestDataGenerator.generateRandomAuthor();
 ```
 
-### Custom Test Data
-Create custom test data files in `src/test/resources/testdata/` directory.
 

@@ -4,6 +4,7 @@
     
     <listeners>
         <listener class-name="com.bookstore.api.automation.listeners.TestListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
     </listeners>
     
     <test name="Books API Tests" preserve-order="true">
