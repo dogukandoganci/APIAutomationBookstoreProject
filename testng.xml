@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Bookstore API Test Suite" verbose="1">
+    
+    <listeners>
+        <listener class-name="com.bookstore.api.automation.listeners.TestListener"/>
+    </listeners>
+    
+    <test name="Books API Tests" preserve-order="true">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.BookAPITests"/>
+        </classes>
+    </test>
+    
+    <test name="Authors API Tests" preserve-order="true">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.AuthorAPITests"/>
+        </classes>
+    </test>
+    
+    <test name="Performance Tests" preserve-order="true">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.PerformanceTests"/>
+        </classes>
+    </test>
+    
+    <test name="All API Tests" preserve-order="true">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.BookAPITests"/>
+            <class name="com.bookstore.api.automation.tests.AuthorAPITests"/>
+            <class name="com.bookstore.api.automation.tests.PerformanceTests"/>
+        </classes>
+    </test>
+    
+</suite>

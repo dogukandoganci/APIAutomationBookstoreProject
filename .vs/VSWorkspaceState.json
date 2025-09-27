@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.github",
+    "\\.github\\workflows",
+    "\\.settings",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\com",
+    "\\src\\main\\java\\com\\bookstore",
+    "\\src\\main\\java\\com\\bookstore\\api"
+  ],
+  "SelectedNode": "\\src\\test\\java\\com\\bookstore\\api\\automation\\models",
+  "PreviewInSolutionExplorer": false
+}

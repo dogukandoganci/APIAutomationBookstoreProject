@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "Title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Description": {
+      "type": "string"
+    },
+    "PageCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "Excerpt": {
+      "type": "string"
+    },
+    "PublishDate": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["ID", "Title", "Description", "PageCount", "Excerpt", "PublishDate"],
+  "additionalProperties": false
+}

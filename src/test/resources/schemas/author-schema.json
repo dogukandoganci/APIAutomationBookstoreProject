@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "IDBook": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "FirstName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "LastName": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["ID", "IDBook", "FirstName", "LastName"],
+  "additionalProperties": false
+}

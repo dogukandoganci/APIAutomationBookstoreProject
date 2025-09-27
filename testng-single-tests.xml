@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Single Test Suite" verbose="1">
+    
+    <listeners>
+        <listener class-name="com.bookstore.api.automation.listeners.TestListener"/>
+    </listeners>
+    
+    <!-- Books API - Happy Path Tests -->
+    <test name="Books Happy Path Tests">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.BookAPITests">
+                <methods>
+                    <include name="testGetAllBooks"/>
+                    <include name="testGetBookById"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Books API - Edge Case Tests -->
+    <test name="Books Edge Case Tests">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.BookAPITests">
+                <methods>
+                    <include name="testGetBookWithInvalidId"/>
+                    <include name="testCreateBookWithInvalidData"/>
+                    <include name="testGetBookWithNonExistentId"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Authors API - Happy Path Tests -->
+    <test name="Authors Happy Path Tests">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.AuthorAPITests">
+                <methods>
+                    <include name="testGetAllAuthors"/>
+                    <include name="testGetAuthorById"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Performance Tests -->
+    <test name="Performance Tests">
+        <classes>
+            <class name="com.bookstore.api.automation.tests.PerformanceTests">
+                <methods>
+                    <include name="testBooksAPIPerformance"/>
+                    <include name="testAuthorsAPIPerformance"/>
+                    <include name="testConcurrentAPICalls"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

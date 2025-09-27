@@ -1,0 +1,20 @@
+[
+  {
+    "ID": 1,
+    "IDBook": 1,
+    "FirstName": "F. Scott",
+    "LastName": "Fitzgerald"
+  },
+  {
+    "ID": 2,
+    "IDBook": 2,
+    "FirstName": "Harper",
+    "LastName": "Lee"
+  },
+  {
+    "ID": 3,
+    "IDBook": 3,
+    "FirstName": "George",
+    "LastName": "Orwell"
+  }
+]

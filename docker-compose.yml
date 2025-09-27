@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  api-tests:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./reports:/app/reports
+      - ./allure-results:/app/allure-results
+    environment:
+      - BASE_URL=https://fakerestapi.azurewebsites.net
+    command: ["./mvnw", "test", "allure:report", "allure:serve"]
+    
+  allure-server:
+    image: frankescobar/allure-docker-service
+    ports:
+      - "5050:5050"
+    environment:
+      - CHECK_RESULTS_EVERY_SECONDS=3
+      - KEEP_HISTORY=1
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./allure-reports:/app/default-reports
